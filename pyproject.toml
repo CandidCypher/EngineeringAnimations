@@ -1,0 +1,9 @@
+[project]
+name = "engineering-animations"
+version = "0.1.0"
+description = "Code examples and explorations from the Python Engineering Animations Udemy course"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib",
+    "pandas",
+]
